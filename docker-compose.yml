@@ -1,0 +1,18 @@
+services:
+  api:
+    build: .
+    image: bitcoin-crypto-app:latest
+    environment:
+      - PORT=3000
+      - LOG_LEVEL=info
+      - CACHE_TTL_MS=30000
+      - COINGECKO_BASE=https://api.coingecko.com/api/v3
+      - BLOCKSTREAM_BASE=https://blockstream.info/api
+      - MEMPOOL_BASE=https://mempool.space/api
+      # Uncomment and set these if you have a local/remote Bitcoin Core node
+      # - BITCOIN_RPC_URL=http://bitcoind:8332
+      # - BITCOIN_RPC_USER=bitcoin
+      # - BITCOIN_RPC_PASSWORD=yourpassword
+    ports:
+      - "3000:3000"
+    restart: unless-stopped

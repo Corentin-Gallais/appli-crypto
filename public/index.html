@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Courbe Crypto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="bar">
+    <div class="left">
+      <strong>Courbe Crypto</strong>
+    </div>
+    <div class="right">
+      <label>Asset
+        <select id="asset">
+          <option value="bitcoin">bitcoin</option>
+          <option value="ethereum">ethereum</option>
+          <option value="solana">solana</option>
+        </select>
+      </label>
+      <label>Devise
+        <select id="currency">
+          <option value="usd">usd</option>
+          <option value="eur">eur</option>
+        </select>
+      </label>
+      <label>Période
+        <select id="days">
+          <option value="1">24h</option>
+          <option value="7">7j</option>
+          <option value="30">30j</option>
+          <option value="90">90j</option>
+        </select>
+      </label>
+      <span id="spot" class="spot">—</span>
+      <span id="last-update" class="muted">—</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <canvas id="chart" height="200"></canvas>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
